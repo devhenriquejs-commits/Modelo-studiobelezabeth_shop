@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Salão Beth - Beleza, cuidado e estilo em Bragança Paulista. Cortes, coloração, tratamentos capilares, manicure, sobrancelha e loja de cosméticos.">
+    <title>Salão Beth | Beleza &amp; Estilo</title>
+
+    <!-- Tipografia editorial -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+    <!-- Barra de progresso de leitura -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <!-- EDITÁVEL: Nome do negócio/logo -->
+                <a href="#inicio" class="logo">Salão Beth</a>
+
+                <div class="nav-actions">
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#inicio" class="active">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#loja">Loja</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+
+                    <!-- Botão do carrinho: mostra quantos itens foram adicionados -->
+                    <button class="cart-btn" id="cartBtn" type="button" aria-label="Abrir carrinho">
+                        🛒<span class="cart-count" id="cartCount">0</span>
+                    </button>
+
+                    <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="inicio">
+        <div class="hero-background">
+            <img src="img/Fundo.jpeg" alt="Salão de beleza moderno" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">💎 Excelência em beleza há mais de 10 anos</div>
+                <h1>SALÃO BETH — Onde beleza e estilo se encontram</h1>
+                <p class="hero-subtitle">Transforme seu visual com cuidado personalizado. Cortes modernos, colorações exclusivas, tratamentos capilares, manicure, sobrancelha e produtos selecionados em um ambiente sofisticado e acolhedor.</p>
+                <div class="hero-buttons">
+                    <a href="#contato" class="btn btn-primary">Agendar Horário</a>
+                    <a href="https://wa.me/5511963211919" class="btn btn-secondary-light" target="_blank" rel="noopener">Falar no WhatsApp</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">Bragança Paulista</span>
+                        <span class="stat-label">Vila Batista e região</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Anos de experiência</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label">Avaliação média</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <img src="img/IMG_logo.png" alt="Logo e destaque do Salão Beth" class="hero-main-image">
+                    <a href="#contato" class="floating-badge">Agende agora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE ========== -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Nossa História</span>
+                <h2>Sobre o Salão Beth</h2>
+                <p>Mais que beleza, uma experiência inesquecível</p>
+            </div>
+            <div class="sobre-content">
+                <div class="sobre-image">
+                    <img src="img/IMG-20261114-WA9940.jpg" alt="Espaço e atendimento do Salão Beth">
+                </div>
+                <div class="sobre-info">
+                    <div class="sobre-text">
+                        <p>Com mais de 10 anos de história, o <strong>Salão Beth</strong> nasceu da paixão por transformar a autoestima das pessoas através da beleza e do cuidado.</p>
+                        <p>Oferecemos uma experiência completa em beleza, desde cortes clássicos e modernos até colorações sofisticadas, manicure, pedicure, design de sobrancelhas e penteados para todas as ocasiões. Tudo isso em um ambiente elegante, confortável e acolhedor.</p>
+                    </div>
+                    <div class="sobre-features">
+                        <div class="feature">
+                            <div class="feature-icon">👩‍🎨</div>
+                            <div>
+                                <h3>Profissional Especializada</h3>
+                                <p>Atendimento dedicado com formação certificada e constante atualização.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✨</div>
+                            <div>
+                                <h3>Produtos Premium</h3>
+                                <p>Utilizamos apenas marcas profissionais reconhecidas pela performance.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🏆</div>
+                            <div>
+                                <h3>Ambiente Sofisticado</h3>
+                                <p>Espaço pensado nos mínimos detalhes para o seu bem-estar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVIÇOS ========== -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Menu de Cuidados</span>
+                <h2>Nossos Serviços</h2>
+                <p>Soluções completas de beleza para você se sentir incrível</p>
+            </div>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="img/img4.png" alt="Corte de cabelo profissional">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Cortes de Cabelo</h3>
+                        <p>Cortes modernos e clássicos para todos os estilos. Consulta personalizada para encontrar o corte ideal para você.</p>
+                        <span class="preco">A partir de R$ 80,00</span>
+                        <a href="https://wa.me/5511963211919" class="btn-servico" target="_blank" rel="noopener">Agendar este serviço →</a>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="img/img3.png" alt="Coloração e luzes">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Coloração &amp; Luzes</h3>
+                        <p>Coloração completa, mechas, ombré hair, balayage e técnicas exclusivas com produtos de alta performance.</p>
+                        <span class="preco">A partir de R$ 180,00</span>
+                        <a href="https://wa.me/5511963211919" class="btn-servico" target="_blank" rel="noopener">Agendar este serviço →</a>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="img/img1.jpg" alt="Tratamentos capilares">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Tratamentos Capilares</h3>
+                        <p>Reconstrução, hidratação profunda, botox capilar, cauterização e cronograma capilar personalizado.</p>
+                        <span class="preco">A partir de R$ 120,00</span>
+                        <a href="https://wa.me/5511963211919" class="btn-servico" target="_blank" rel="noopener">Agendar este serviço →</a>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="img/img2.jpg" alt="Manicure e pedicure">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Manicure &amp; Pedicure</h3>
+                        <p>Esmaltação, unhas em gel, alongamento, nail art e spa para mãos e pés com produtos de qualidade.</p>
+                        <span class="preco">A partir de R$ 35,00</span>
+                        <a href="https://wa.me/5511963211919" class="btn-servico" target="_blank" rel="noopener">Agendar este serviço →</a>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="img/img5.png" alt="Sobrancelha">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Sobrancelha</h3>
+                        <p>Design de sobrancelhas para eventos, casamentos, festas, ensaios fotográficos e dia a dia.</p>
+                        <span class="preco">A partir de R$ 150,00</span>
+                        <a href="https://wa.me/5511963211919" class="btn-servico" target="_blank" rel="noopener">Agendar este serviço →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LOJA ========== -->
+    <!-- EDITÁVEL: 43 produtos organizados por categoria. Clique na foto para abrir a visualização rápida -->
+    <section class="loja" id="loja">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Home Care</span>
+                <h2>Nossa Loja</h2>
+                <p>Produtos selecionados para prolongar o cuidado do salão na sua casa</p>
+            </div>
+
+            <!-- BUSCA E FILTRO -->
+            <div class="loja-busca">
+                <input type="search" id="lojaBusca" placeholder="Buscar produto (ex.: shampoo, creme, sabonete)" aria-label="Buscar produto">
+                <button type="button" class="busca-limpar" id="buscaLimpar" aria-label="Limpar busca" hidden>✕</button>
+            </div>
+            <div class="loja-filtros" id="lojaFiltros" role="group" aria-label="Filtrar produtos por categoria">
+                <button type="button" class="filtro-btn active" data-filtro="todos" aria-pressed="true">Todos</button>
+                <button type="button" class="filtro-btn" data-filtro="shampoo" aria-pressed="false">Shampoo e Condicionador</button>
+                <button type="button" class="filtro-btn" data-filtro="mascaras" aria-pressed="false">Máscaras e Tratamentos</button>
+                <button type="button" class="filtro-btn" data-filtro="cremes" aria-pressed="false">Cremes e Óleos</button>
+                <button type="button" class="filtro-btn" data-filtro="sabonetes" aria-pressed="false">Sabonetes</button>
+                <button type="button" class="filtro-btn" data-filtro="desodorantes" aria-pressed="false">Desodorantes</button>
+                <button type="button" class="filtro-btn" data-filtro="solar" aria-pressed="false">Protetor solar</button>
+                <button type="button" class="filtro-btn" data-filtro="perfumaria" aria-pressed="false">Perfumaria</button>
+            </div>
+            <p class="loja-contador" id="lojaContador">Mostrando 43 de 43 produtos</p>
+            <p class="loja-vazio" id="lojaVazio" hidden>Nenhum produto encontrado. Tente outra palavra ou escolha outra categoria.</p>
+
+            <div class="produtos-grid">
+                <h3 class="produtos-titulo" data-categoria="shampoo">Shampoo e Condicionador</h3>
+                <!-- PRODUTO 1 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA1356.jpg" alt="Kit Pós-Química Argan Oil e Keratin – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Kit Pós-Química Argan Oil e Keratin – Sollaris</h3>
+                        <p class="produto-descricao">Shampoo, condicionador e máscara de 300 g da linha pós-química, com argan oil e keratin.</p>
+                        <span class="preco">R$ 150,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Kit%20P%C3%B3s-Qu%C3%ADmica%20Argan%20Oil%20e%20Keratin%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 2 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA9930.jpg" alt="Kit Mandioca Hidratante – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Kit Mandioca Hidratante – Sollaris</h3>
+                        <p class="produto-descricao">Kit com shampoo hidratante e máscara de mandioca de 300 g, com aloe vera e pantenol.</p>
+                        <span class="preco">R$ 150,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Kit%20Mandioca%20Hidratante%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 3 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA4545.jpg" alt="Shampoo e Condicionador Mandioca Hidratante – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Shampoo e Condicionador Mandioca Hidratante – Sollaris</h3>
+                        <p class="produto-descricao">Dupla hidratante de 500 ml cada, com aloe vera e pantenol.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir (ex.: R$ 89,90) -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Shampoo%20e%20Condicionador%20Mandioca%20Hidratante%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 4 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA9628.jpg" alt="Shampoo e Condicionador Forte Fortalecedor – Sollaris Professional">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Shampoo e Condicionador Forte Fortalecedor – Sollaris Professional</h3>
+                        <p class="produto-descricao">Dupla fortalecedora de 500 ml cada, para força e brilho, com D-pantenol, biotina e cafeína. Hidroproteção intensa e ação anti-queda.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Shampoo%20e%20Condicionador%20Forte%20Fortalecedor%20%E2%80%93%20Sollaris%20Professional" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 5 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA8196.jpg" alt="Shampoo Forte Fortalecedor 500 ml – Sollaris Professional">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Shampoo Forte Fortalecedor 500 ml – Sollaris Professional</h3>
+                        <p class="produto-descricao">Shampoo fortalecedor da linha Forte (força e brilho), com D-pantenol, biotina e queratina. Uso profissional. 500 ml.</p>
+                        <span class="preco">R$ 50,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Shampoo%20Forte%20Fortalecedor%20500%20ml%20%E2%80%93%20Sollaris%20Professional" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 6 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA7736.jpg" alt="Condicionador Forte Fortalecedor 500 ml – Sollaris Professional">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Condicionador Forte Fortalecedor 500 ml – Sollaris Professional</h3>
+                        <p class="produto-descricao">Condicionador fortalecedor da linha Forte (força e brilho), com D-pantenol, biotina e queratina. Luminosidade intensa, sem sal. Uso profissional. 500 ml.</p>
+                        <span class="preco">R$ 50,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Condicionador%20Forte%20Fortalecedor%20500%20ml%20%E2%80%93%20Sollaris%20Professional" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 7 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA0640.jpg" alt="Shampoo Hidratante Mandioca 500 ml – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Shampoo Hidratante Mandioca 500 ml – Sollaris</h3>
+                        <p class="produto-descricao">Shampoo hidratante da linha Mandioca, com colágeno, aloe vera e pantenol. 500 ml.</p>
+                        <span class="preco">R$ 50,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Shampoo%20Hidratante%20Mandioca%20500%20ml%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 8 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA2737.jpg" alt="Condicionador Hidratante Mandioca 500 ml – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Condicionador Hidratante Mandioca 500 ml – Sollaris</h3>
+                        <p class="produto-descricao">Condicionador hidratante da linha Mandioca, com aloe vera e pantenol, para cabelos opacos e quebradiços (fortalecimento + hidratação). Uso profissional. 500 ml.</p>
+                        <span class="preco">R$ 50,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Condicionador%20Hidratante%20Mandioca%20500%20ml%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 9 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA5904.jpg" alt="Condicionador Pós-Química Argan Oil e Keratin 500 ml – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Condicionador Pós-Química Argan Oil e Keratin 500 ml – Sollaris</h3>
+                        <p class="produto-descricao">Condicionador de tratamento da linha pós-química, com argan oil e keratin. Uso profissional. 500 ml.</p>
+                        <span class="preco">R$ 50,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Condicionador%20P%C3%B3s-Qu%C3%ADmica%20Argan%20Oil%20e%20Keratin%20500%20ml%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 10 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA4064.jpg" alt="Shampoo Lumina Reconstrução de Danos Extremos 300 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Shampoo Lumina Reconstrução de Danos Extremos 300 ml – Natura</h3>
+                        <p class="produto-descricao">Para cabelos quimicamente danificados, com a tecnologia BioProteína tripla ação (ativo reconstrutor). 300 ml.</p>
+                        <span class="preco">R$ 50,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Shampoo%20Lumina%20Reconstru%C3%A7%C3%A3o%20de%20Danos%20Extremos%20300%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 11 -->
+                <div class="produto-card" data-categoria="shampoo">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA8114.jpg" alt="Condicionador Lumina Reconstrução de Danos Extremos 300 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Condicionador Lumina Reconstrução de Danos Extremos 300 ml – Natura</h3>
+                        <p class="produto-descricao">Para cabelos quimicamente danificados, com a tecnologia BioProteína tripla ação (ativo reconstrutor).</p>
+                        <span class="preco">R$ 50,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Condicionador%20Lumina%20Reconstru%C3%A7%C3%A3o%20de%20Danos%20Extremos%20300%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="produtos-titulo" data-categoria="mascaras">Máscaras e Tratamentos</h3>
+                <!-- PRODUTO 12 -->
+                <div class="produto-card" data-categoria="mascaras">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA9412.jpg" alt="Máscara Pós-Química Argan Oil e Keratin 300 g – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Máscara Pós-Química Argan Oil e Keratin 300 g – Sollaris</h3>
+                        <p class="produto-descricao">Máscara de tratamento da linha pós-química, com argan oil e keratin. 300 g.</p>
+                        <span class="preco">R$ 60,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20M%C3%A1scara%20P%C3%B3s-Qu%C3%ADmica%20Argan%20Oil%20e%20Keratin%20300%20g%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 13 -->
+                <div class="produto-card" data-categoria="mascaras">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261114-WA6052.jpg" alt="Máscara Lumina Reconstrução de Danos Extremos 50 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Máscara Lumina Reconstrução de Danos Extremos 50 ml – Natura</h3>
+                        <p class="produto-descricao">Máscara para cabelos quimicamente danificados, com a tecnologia BioProteína tripla ação (ativo reconstrutor). 50 ml.</p>
+                        <span class="preco">R$ 60,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20M%C3%A1scara%20Lumina%20Reconstru%C3%A7%C3%A3o%20de%20Danos%20Extremos%2050%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 14 -->
+                <div class="produto-card" data-categoria="mascaras">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA1915.jpg" alt="Máscara Lumina Reconstrução de Danos Extremos 60 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Máscara Lumina Reconstrução de Danos Extremos 60 ml – Natura</h3>
+                        <p class="produto-descricao">Máscara condicionadora regeneradora para cabelos quimicamente danificados, com BioProteína tripla ação.</p>
+                        <span class="preco">R$ 60,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20M%C3%A1scara%20Lumina%20Reconstru%C3%A7%C3%A3o%20de%20Danos%20Extremos%2060%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 15 -->
+                <div class="produto-card" data-categoria="mascaras">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA5728.jpg" alt="Máscara Mix Platinum 300 g – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Máscara Mix Platinum 300 g – Sollaris</h3>
+                        <p class="produto-descricao">Máscara para cabelos loiros e grisalhos, com queratina, açaí e extrato de arroz.</p>
+                        <span class="preco">R$ 60,00</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20M%C3%A1scara%20Mix%20Platinum%20300%20g%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 16 -->
+                <div class="produto-card" data-categoria="mascaras">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0090.jpg" alt="Argan Oil 60 ml – Sollaris">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Argan Oil 60 ml – Sollaris</h3>
+                        <p class="produto-descricao">Para todo tipo de cabelo: brilho, sem pontas duplas, anti-frizz e ultra hidratação.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Argan%20Oil%2060%20ml%20%E2%80%93%20Sollaris" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="produtos-titulo" data-categoria="cremes">Cremes e Óleos Corporais</h3>
+                <!-- PRODUTO 17 -->
+                <div class="produto-card" data-categoria="cremes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0055.jpg" alt="Creme para o Corpo Tododia Flor de Pera e Melissa 100 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Creme para o Corpo Tododia Flor de Pera e Melissa 100 ml – Natura</h3>
+                        <p class="produto-descricao">Creme para o corpo com nutrição prebiótica, que se adapta às mudanças da sua pele. Flor de pera e melissa. 100 ml.</p>
+                        <span class="preco">R$ 39,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Creme%20para%20o%20Corpo%20Tododia%20Flor%20de%20Pera%20e%20Melissa%20100%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 18 -->
+                <div class="produto-card" data-categoria="cremes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0058.jpg" alt="Creme para o Corpo Tododia Edição Especial Maçã Caramelada e Baunilha 400 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Creme para o Corpo Tododia Edição Especial Maçã Caramelada e Baunilha 400 ml – Natura</h3>
+                        <p class="produto-descricao">Creme para o corpo com nutrição prebiótica, edição especial. Maçã caramelada e baunilha. 400 ml.</p>
+                        <span class="preco">R$ 78,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Creme%20para%20o%20Corpo%20Tododia%20Edi%C3%A7%C3%A3o%20Especial%20Ma%C3%A7%C3%A3%20Caramelada%20e%20Baunilha%20400%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 19 -->
+                <div class="produto-card" data-categoria="cremes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0059.jpg" alt="Creme-Sorbet para o Corpo Tododia Manga Rosa e Água de Coco 400 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Creme-Sorbet para o Corpo Tododia Manga Rosa e Água de Coco 400 ml – Natura</h3>
+                        <p class="produto-descricao">Creme-sorbet para o corpo com nutrição prebiótica, que se adapta às mudanças da pele. Manga rosa e água de coco. 400 ml.</p>
+                        <span class="preco">R$ 78,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Creme-Sorbet%20para%20o%20Corpo%20Tododia%20Manga%20Rosa%20e%20%C3%81gua%20de%20Coco%20400%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 20 -->
+                <div class="produto-card" data-categoria="cremes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0056.jpg" alt="Ekos Tukumã – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Ekos Tukumã – Natura</h3>
+                        <p class="produto-descricao">Linha Ekos Tukumã da Natura.</p>
+                        <span class="preco">R$ 74,30</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Ekos%20Tukum%C3%A3%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 21 -->
+                <div class="produto-card" data-categoria="cremes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0057.jpg" alt="Polpa para o Corpo Antidanos Ekos Andiroba 200 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Polpa para o Corpo Antidanos Ekos Andiroba 200 ml – Natura</h3>
+                        <p class="produto-descricao">Polpa para o corpo antidanos que recompõe a barreira cutânea. 200 ml.</p>
+                        <span class="preco">R$ 129,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Polpa%20para%20o%20Corpo%20Antidanos%20Ekos%20Andiroba%20200%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 22 -->
+                <div class="produto-card" data-categoria="cremes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0060.jpg" alt="Óleo Bifásico Corporal Tododia Cereja e Avelã 120 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Óleo Bifásico Corporal Tododia Cereja e Avelã 120 ml – Natura</h3>
+                        <p class="produto-descricao">Óleo bifásico corporal que hidrata intensamente e perfuma a pele. Cereja e avelã. 120 ml.</p>
+                        <span class="preco">R$ 62,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20%C3%93leo%20Bif%C3%A1sico%20Corporal%20Tododia%20Cereja%20e%20Avel%C3%A3%20120%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="produtos-titulo" data-categoria="sabonetes">Sabonetes</h3>
+                <!-- PRODUTO 23 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA1952.jpg" alt="Sabonete em Barra Tododia Néctar de Mel – Edição Especial – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete em Barra Tododia Néctar de Mel – Edição Especial – Natura</h3>
+                        <p class="produto-descricao">Caixa com 5 unidades de 90 g. Puro vegetal, feito com base vegetal e livre de gordura animal.</p>
+                        <span class="preco">R$ 34,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20em%20Barra%20Tododia%20N%C3%A9ctar%20de%20Mel%20%E2%80%93%20Edi%C3%A7%C3%A3o%20Especial%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 24 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA4654.jpg" alt="Sabonete em Barra Tododia Macadâmia – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete em Barra Tododia Macadâmia – Natura</h3>
+                        <p class="produto-descricao">Caixa com 5 unidades de 90 g. Puro vegetal, feito com base vegetal e livre de gordura animal.</p>
+                        <span class="preco">R$ 34,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20em%20Barra%20Tododia%20Macad%C3%A2mia%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 25 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0052.jpg" alt="Sabonete em Barra Tododia Capim Limão e Hortelã – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete em Barra Tododia Capim Limão e Hortelã – Natura</h3>
+                        <p class="produto-descricao">Caixa com 5 unidades de 90 g, com capim limão e hortelã. Puro vegetal, feito com base vegetal e livre de gordura animal.</p>
+                        <span class="preco">R$ 34,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20em%20Barra%20Tododia%20Capim%20Lim%C3%A3o%20e%20Hortel%C3%A3%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 26 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0053.jpg" alt="Sabonete em Barra Tododia Edição Especial Maçã Caramelada e Baunilha – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete em Barra Tododia Edição Especial Maçã Caramelada e Baunilha – Natura</h3>
+                        <p class="produto-descricao">Edição especial. Caixa com 5 unidades de 90 g, com maçã caramelada e baunilha. Puro vegetal e livre de gordura animal.</p>
+                        <span class="preco">R$ 34,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20em%20Barra%20Tododia%20Edi%C3%A7%C3%A3o%20Especial%20Ma%C3%A7%C3%A3%20Caramelada%20e%20Baunilha%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 27 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA5761.jpg" alt="Sabonete em Barra Tododia Noites de Verão – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete em Barra Tododia Noites de Verão – Natura</h3>
+                        <p class="produto-descricao">Caixa com 5 unidades de 90 g, com amora e flor de pêssego. Puro vegetal e livre de gordura animal.</p>
+                        <span class="preco">R$ 34,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20em%20Barra%20Tododia%20Noites%20de%20Ver%C3%A3o%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 28 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA8710.jpg" alt="Sabonete em Barra Tododia Morango e Baunilha Dourada – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete em Barra Tododia Morango e Baunilha Dourada – Natura</h3>
+                        <p class="produto-descricao">Caixa com 5 unidades de 90 g, com morango e baunilha dourada. Puro vegetal e livre de gordura animal.</p>
+                        <span class="preco">R$ 34,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20em%20Barra%20Tododia%20Morango%20e%20Baunilha%20Dourada%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 29 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA8993.jpg" alt="Sabonete Esfoliante Energizante Tododia Energia – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete Esfoliante Energizante Tododia Energia – Natura</h3>
+                        <p class="produto-descricao">Caixa com 2 unidades de 90 g, com flor de gengibre e tangerina. Renova e elimina as impurezas da pele.</p>
+                        <span class="preco">R$ 20,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20Esfoliante%20Energizante%20Tododia%20Energia%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 30 -->
+                <div class="produto-card" data-categoria="sabonetes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA5357.jpg" alt="Sabonete Mamãe e Bebê – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Sabonete Mamãe e Bebê – Natura</h3>
+                        <p class="produto-descricao">Caixa com 2 unidades de 100 g. Desde o primeiro banho, não resseca a pele do bebê.</p>
+                        <span class="preco">R$ 34,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Sabonete%20Mam%C3%A3e%20e%20Beb%C3%AA%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="produtos-titulo" data-categoria="desodorantes">Desodorantes</h3>
+                <!-- PRODUTO 31 -->
+                <div class="produto-card" data-categoria="desodorantes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA3774.jpg" alt="Desodorante Roll-on On Duty Care – Avon">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Desodorante Roll-on On Duty Care – Avon</h3>
+                        <p class="produto-descricao">Linha On Duty Care com proteção de 48 h ou 72 h, em versões como Invisible, Classic, Max Protection e Active. Preço por unidade.</p>
+                        <span class="preco">R$ 11,49</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Desodorante%20Roll-on%20On%20Duty%20Care%20%E2%80%93%20Avon" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 32 -->
+                <div class="produto-card" data-categoria="desodorantes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0054.jpg" alt="Desodorante Antitranspirante Roll-on Tododia Noites de Verão 70 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Desodorante Antitranspirante Roll-on Tododia Noites de Verão 70 ml – Natura</h3>
+                        <p class="produto-descricao">Desodorante antitranspirante roll-on com ação prebiótica, proteção de 72 h com performance e secagem rápida. 70 ml.</p>
+                        <span class="preco">R$ 29,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Desodorante%20Antitranspirante%20Roll-on%20Tododia%20Noites%20de%20Ver%C3%A3o%2070%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 33 -->
+                <div class="produto-card" data-categoria="desodorantes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0490.jpg" alt="Homem Refil Deo Corporal Masculino em Spray 100 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Homem Refil Deo Corporal Masculino em Spray 100 ml – Natura</h3>
+                        <p class="produto-descricao">Refil de desodorante corporal masculino em spray da linha Homem. 100 ml.</p>
+                        <span class="preco">R$ 44,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Homem%20Refil%20Deo%20Corporal%20Masculino%20em%20Spray%20100%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 34 -->
+                <div class="produto-card" data-categoria="desodorantes">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA3750.jpg" alt="Luna Girl Gel Desodorante Hidratante Iluminador Corporal 100 g – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Luna Girl Gel Desodorante Hidratante Iluminador Corporal 100 g – Natura</h3>
+                        <p class="produto-descricao">Gel desodorante hidratante e iluminador corporal da linha Luna Girl. 100 g.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Luna%20Girl%20Gel%20Desodorante%20Hidratante%20Iluminador%20Corporal%20100%20g%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="produtos-titulo" data-categoria="solar">Protetor Solar</h3>
+                <!-- PRODUTO 35 -->
+                <div class="produto-card" data-categoria="solar">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA4292.jpg" alt="Protetor Solar Care Sun+ FPS 30 200 g – Avon">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Protetor Solar Care Sun+ FPS 30 200 g – Avon</h3>
+                        <p class="produto-descricao">Protetor solar com FPS 30, hidratação e proteção UVA/UVB. 80 minutos de resistência à água. 200 g.</p>
+                        <span class="preco">R$ 54,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Protetor%20Solar%20Care%20Sun%2B%20FPS%2030%20200%20g%20%E2%80%93%20Avon" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 36 -->
+                <div class="produto-card" data-categoria="solar">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA6327.jpg" alt="Protetor Solar Facial Care Sun+ Rosto FPS 30 40 g – Avon">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Protetor Solar Facial Care Sun+ Rosto FPS 30 40 g – Avon</h3>
+                        <p class="produto-descricao">Protetor solar facial com FPS 30, controle de brilho, hidratação e proteção UVA/UVB. Toque seco. 40 g.</p>
+                        <span class="preco">R$ 44,90</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Protetor%20Solar%20Facial%20Care%20Sun%2B%20Rosto%20FPS%2030%2040%20g%20%E2%80%93%20Avon" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="produtos-titulo" data-categoria="perfumaria">Perfumaria</h3>
+                <!-- PRODUTO 37 -->
+                <div class="produto-card" data-categoria="perfumaria">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA6845.jpg" alt="Essencial Exclusivo 100 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Essencial Exclusivo 100 ml – Natura</h3>
+                        <p class="produto-descricao">Linha Essencial Exclusivo da Natura, embalagem de 100 ml.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Essencial%20Exclusivo%20100%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 38 -->
+                <div class="produto-card" data-categoria="perfumaria">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA9651.jpg" alt="Kaiak Oceano 100 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Kaiak Oceano 100 ml – Natura</h3>
+                        <p class="produto-descricao">Linha Kaiak Oceano da Natura, embalagem de 100 ml.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Kaiak%20Oceano%20100%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 39 -->
+                <div class="produto-card" data-categoria="perfumaria">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA0587.jpg" alt="Kriska Drama 100 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Kriska Drama 100 ml – Natura</h3>
+                        <p class="produto-descricao">Linha Kriska Drama da Natura, embalagem de 100 ml.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Kriska%20Drama%20100%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 40 -->
+                <div class="produto-card" data-categoria="perfumaria">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA2528.jpg" alt="Ilía Completa 50 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Ilía Completa 50 ml – Natura</h3>
+                        <p class="produto-descricao">Linha Ilía Completa da Natura, embalagem de 50 ml.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Il%C3%ADa%20Completa%2050%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 41 -->
+                <div class="produto-card" data-categoria="perfumaria">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA5944.jpg" alt="Luna Girl 25 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Luna Girl 25 ml – Natura</h3>
+                        <p class="produto-descricao">Linha Luna Girl da Natura, embalagem de 25 ml.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Luna%20Girl%2025%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 42 -->
+                <div class="produto-card" data-categoria="perfumaria">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA8508.jpg" alt="Humor + Confiança 25 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Humor + Confiança 25 ml – Natura</h3>
+                        <p class="produto-descricao">Linha Humor da Natura, embalagem de 25 ml.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Humor%20%2B%20Confian%C3%A7a%2025%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- PRODUTO 43 -->
+                <div class="produto-card" data-categoria="perfumaria">
+                    <div class="produto-image">
+                        <img src="produtos/IMG-20261113-WA4919.jpg" alt="Humor + Vibrações 25 ml – Natura">
+                    </div>
+                    <div class="produto-content">
+                        <h3>Humor + Vibrações 25 ml – Natura</h3>
+                        <p class="produto-descricao">Linha Humor da Natura, embalagem de 25 ml.</p>
+                        <!-- EDITÁVEL: Troque "Sob consulta" pelo valor quando definir -->
+                        <span class="preco preco-consulta">Sob consulta</span>
+                        <div class="produto-botoes">
+                            <button type="button" class="btn btn-primary btn-carrinho">Adicionar ao carrinho</button>
+                            <a href="https://wa.me/5511963211919?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20voc%C3%AA%20possui%20esses%20produtos%20dispon%C3%ADveis.%0A%0A1x%20Humor%20%2B%20Vibra%C3%A7%C3%B5es%2025%20ml%20%E2%80%93%20Natura" class="btn btn-whatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BENEFÍCIOS ========== -->
+    <section class="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow eyebrow-light">Diferenciais</span>
+                <h2>Por Que Escolher o Salão Beth?</h2>
+                <p>Detalhes que fazem toda a diferença na sua experiência</p>
+            </div>
+            <div class="beneficios-grid">
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">📅</div>
+                    <h3>Agendamento Online</h3>
+                    <p>Agende seu horário de forma rápida e prática pelo WhatsApp ou telefone.</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">💳</div>
+                    <h3>Formas de Pagamento</h3>
+                    <p>Aceitamos cartões de crédito/débito, PIX e dinheiro. Parcelamento em até 3x.</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">☕</div>
+                    <h3>Café &amp; Conforto</h3>
+                    <p>Ambiente climatizado com café, água e Wi-Fi grátis para seu conforto total.</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">🎯</div>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Consulta individual para entender suas necessidades e criar o visual perfeito.</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">🕐</div>
+                    <h3>Horários Flexíveis</h3>
+                    <p>Aberto de terça a sábado com horários que se adequam à sua rotina.</p>
+                </div>
+                <div class="beneficio-card">
+                    <div class="beneficio-icon">🎁</div>
+                    <h3>Programa Fidelidade</h3>
+                    <p>Acumule pontos a cada visita e ganhe descontos exclusivos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Dúvidas</span>
+                <h2>Perguntas Frequentes</h2>
+                <p>Tire suas dúvidas sobre nossos serviços</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Como funciona o agendamento?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Você pode agendar pelo WhatsApp, telefone ou pessoalmente no salão. Recomendamos agendar com antecedência, especialmente aos finais de semana. Confirmamos seu horário por mensagem ou ligação.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Quais formas de pagamento são aceitas?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceitamos dinheiro, PIX, cartões de débito e crédito (todas as bandeiras). No cartão de crédito, você pode parcelar em até 3x</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Vocês atendem homens e mulheres?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Somos um espaço completo que atende mulheres, homens e crianças, com atenção personalizada ao estilo de cada cliente.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Qual o tempo médio de cada serviço?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Cortes levam cerca de 45 min a 1h. Coloração e tratamentos entre 2h e 3h. Manicure/pedicure aproximadamente 1h. Escovação 45 min. O tempo pode variar conforme a complexidade.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Os produtos utilizados são de qualidade?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Trabalhamos exclusivamente com marcas profissionais de alta qualidade, nacionais e importadas. Todos os produtos são certificados e próprios para uso profissional, garantindo os melhores resultados.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Fazem serviços para noivas e eventos?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Não. No momento não realizamos serviços de noiva, como maquiagem e pacotes de dia de noiva</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        Qual o horário de funcionamento?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Funcionamos de terça a sexta das 9h às 19h e aos sábados das 9h às 18h. Domingos, segundas e feriados fechados. Em épocas especiais (festas de fim de ano, Dia das Mães) podemos ter horários estendidos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Visite-nos</span>
+                <h2>Entre em Contato</h2>
+                <p>Agende seu horário e venha nos visitar</p>
+            </div>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>(11) 96321-1919</p>
+                            <a href="https://wa.me/5511963211919" class="btn btn-whatsapp" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📸</div>
+                        <div>
+                            <h4>Instagram</h4>
+                            <!-- EDITÁVEL: Troque pelo @ e link reais do Instagram -->
+                            <p>@studiobethrosa</p>
+                            <a href="https://www.instagram.com/studiobethrosa/" class="btn btn-instagram" target="_blank" rel="noopener">Seguir no Instagram</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua Ruth Franco Rocha, 250 — Vila Batista<br>Bragança Paulista - SP, 12908-730</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🕐</div>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Terça a Sexta: 9h às 19h<br>Sábado: 9h às 18h<br>Domingo e Segunda: Fechado</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contato-mapa">
+                    <div class="mapa-placeholder" role="button" tabindex="0" aria-label="Abrir endereço do Salão Beth no Google Maps">
+                        <div class="mapa-pin">📍</div>
+                        <p>Salão Beth</p>
+                        <span>Rua Ruth Franco Rocha, 250 — Bragança Paulista</span>
+                        <span class="mapa-cta">Clique para abrir no Google Maps →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ÁREA RESERVADA PARA AGENTE DE IA ========== -->
+    <div id="ai-agent-container" class="ai-agent-area"></div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Salão Beth</div>
+                <p>Transformando beleza em arte há mais de 10 anos.</p>
+                <div class="footer-links">
+                    <a href="#inicio">Início</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#loja">Loja</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <div class="footer-social">
+                    <!-- EDITÁVEL: Troque os links do Instagram e Facebook pelos reais -->
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">👍</a>
+                    <a href="https://wa.me/5511963211919" target="_blank" rel="noopener" aria-label="WhatsApp">📱</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Salão Beth. Todos os direitos reservados.</p>
+                <p><a href="#privacidade">Política de Privacidade</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Política de Privacidade -->
+    <section class="privacidade" id="privacidade">
+        <div class="container">
+            <h3>Política de Privacidade</h3>
+            <p>O Salão Beth respeita sua privacidade. Os dados coletados são utilizados apenas para agendamentos e comunicação com clientes. Não compartilhamos informações pessoais com terceiros sem consentimento. Fotos de transformações são utilizadas apenas com autorização expressa do cliente.</p>
+        </div>
+    </section>
+
+    <!-- ========== CARRINHO DE COMPRAS ========== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true" aria-label="Carrinho de compras">
+        <div class="cart-header">
+            <h3>Seu carrinho</h3>
+            <button class="cart-close" id="cartClose" type="button" aria-label="Fechar carrinho">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total estimado</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button class="btn btn-whatsapp" id="cartCheckout" type="button">Finalizar pedido pelo WhatsApp</button>
+            <button class="cart-clear" id="cartClear" type="button">Esvaziar carrinho</button>
+        </div>
+    </aside>
+
+    <!-- ========== MODAL DE VISUALIZAÇÃO RÁPIDA DO PRODUTO ========== -->
+    <div class="modal-overlay" id="produtoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose" type="button" aria-label="Fechar detalhes">✕</button>
+            <div class="modal-grid">
+                <div class="modal-img-wrap">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <span class="modal-categoria" id="modalCategoria"></span>
+                    <h3 id="modalTitulo"></h3>
+                    <p id="modalDesc"></p>
+                    <span class="preco" id="modalPreco"></span>
+                    <div class="modal-actions">
+                        <button type="button" class="btn btn-primary" id="modalAddCart">Adicionar ao carrinho</button>
+                        <a href="#" class="btn btn-whatsapp" id="modalWhatsapp" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== NOTIFICAÇÃO TOAST ========== -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <span id="toastTexto">Produto adicionado ao carrinho</span>
+        <button type="button" class="toast-link" id="toastVerCarrinho">Ver carrinho</button>
+    </div>
+
+    <!-- ========== BOTÕES FLUTUANTES (WHATSAPP + VOLTAR AO TOPO) ========== -->
+    <div class="floating-actions" id="floatingActions">
+        <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+        <a href="https://wa.me/5511963211919" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+            💬
+        </a>
+    </div>
+
+    <script src="script.js?v=5"></script>
+</body>
+</html>
+```
+
+---
